@@ -605,3 +605,6 @@ strong { font-weight: 700; }
   .doc-price-row { grid-template-columns: 1fr; gap: 4px; }
   .doc-price-row span:last-child { text-align: left; }
 }
+
+/* блог: заголовки тем же шрифтом, что и на сайте */
+:root { --ff-head: var(--font-head); }

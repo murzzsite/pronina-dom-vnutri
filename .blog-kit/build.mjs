@@ -131,7 +131,7 @@ function loadChrome() {
   footerHtml = grab(/<footer[\s\S]*?<\/footer>/i);
   metrika = (indexHtml.match(/<!--\s*Yandex\.Metrika counter\s*-->[\s\S]*?<!--\s*\/Yandex\.Metrika counter\s*-->/i) || [''])[0];
   headLinks = (indexHtml.match(/<head>([\s\S]*?)<\/head>/i)?.[1].match(/<link[^>]+>/gi) || [])
-    .filter(t => /rel="(icon|preconnect|stylesheet|apple-touch-icon)"/.test(t)).map(rewrite).join('\n');
+    .filter(t => /rel="(icon|preconnect|stylesheet|apple-touch-icon)"/.test(t) && !/blog\/blog\.css/.test(t)).map(rewrite).join('\n');
   themeColor = (indexHtml.match(/<meta name="theme-color"[^>]*>/i) || [''])[0];
   hasScript = /<script[^>]+src="script\.js"/.test(indexHtml);
 }
@@ -275,7 +275,7 @@ if (MARK.test(indexHtml)) {
 }
 
 const NAVMARK = /<!-- BLOGNAV:START -->[\s\S]*?<!-- BLOGNAV:END -->/;
-if (NAVMARK.test(nextIndex)) nextIndex = nextIndex.replace(NAVMARK, () => `<!-- BLOGNAV:START -->${published.length ? '<a href="blog/">Блог</a>' : ''}<!-- BLOGNAV:END -->`);
+if (NAVMARK.test(nextIndex)) nextIndex = nextIndex.replace(NAVMARK, () => `<!-- BLOGNAV:START -->${published.length ? '<a href="blog/">Статьи</a>' : ''}<!-- BLOGNAV:END -->`);
 if (nextIndex !== indexHtml) fs.writeFileSync(path.join(ROOT, 'index.html'), nextIndex);
 loadChrome();
 
