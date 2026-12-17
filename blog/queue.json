@@ -1,6 +1,6 @@
 {
   "site": "https://domvnutritebya.ru",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "awaiting": [
     {
       "slug": "srivayus-na-detey-chto-delat",
@@ -29,6 +29,12 @@
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "proshlye-otnosheniya-zaversheny-samoproverka",
+      "title": "Как понять, что прошлые отношения действительно завершены? 16 вопросов для самопроверки",
+      "url": "https://domvnutritebya.ru/blog/proshlye-otnosheniya-zaversheny-samoproverka/",
+      "date": "2026-12-17"
+    },
     {
       "slug": "obestsenivanie-v-pare",
       "title": "Обесценивание в паре: как распознать, почему оно появляется и что делать",
