@@ -33,13 +33,15 @@
     <nav class="nav" id="nav">
       <a href="/#recognize">Узнаёте себя?</a>
       <a href="/#method">О методе</a>
+      <a href="/#diplomas">Дипломы</a>
       <a href="/#diagnostic">Диагностика</a>
       <a href="/#videos">Видео</a>
       <a href="/#faq">Вопросы</a>
+      <a href="/#reviews">Отзывы</a>
       <!-- BLOGNAV:START --><a href="/blog/">Статьи</a><!-- BLOGNAV:END -->
     </nav>
     <div class="header__actions">
-      <a href="/#contact" class="btn btn--primary btn--sm">Записаться на бесплатную диагностику</a>
+      <a href="/#contact" class="btn btn--primary btn--sm">Бесплатная диагностика</a>
     </div>
     <button class="burger" id="burger" aria-label="Меню">
       <span></span><span></span><span></span>
@@ -226,6 +228,11 @@ f.querySelector('.prs').addEventListener('click',function(){f.reset();msg.textCo
     <div class="footer__links">
       <a href="https://t.me/proninat" target="_blank" rel="noopener">Telegram: @proninat</a>
       <a href="https://t.me/talksimply" target="_blank" rel="noopener">Канал <strong>Дом внутри</strong> в Telegram</a>
+      <a href="/#diplomas">Дипломы</a>
+      <a href="/#reviews">Отзывы</a>
+      <a href="/privacy.html">Политика конфиденциальности</a>
+      <a href="/consent.html">Согласие на обработку данных</a>
+      <button type="button" class="privacy-settings" id="privacySettings">Настроить аналитику</button>
     </div>
     <div class="footer__copy">
       <span>© <span id="year"></span> Татьяна Пронина</span>
@@ -233,19 +240,7 @@ f.querySelector('.prs').addEventListener('click',function(){f.reset();msg.textCo
   </div>
 </footer>
 <script src="/script.js" defer></script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114623773', 'ym');
 
-    ym(114623773, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114623773" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 <script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"pronina-dom-vnutri",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body>
 </html>
