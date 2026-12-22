@@ -47,6 +47,12 @@
 
     if (payload._gotcha) return;
 
+    if (!form.elements.consent.checked) {
+      form.elements.consent.reportValidity();
+      return;
+    }
+    payload.consent = 'yes';
+
     if (!payload.name || (!payload.phone && !payload.contact)) {
       alert('Заполните имя и контактные данные');
       return;

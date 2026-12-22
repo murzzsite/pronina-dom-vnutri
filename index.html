@@ -12,19 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="blog/blog.css">
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114623773', 'ym');
 
-    ym(114623773, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114623773" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </head>
 <body>
 
@@ -59,13 +47,15 @@
     <nav class="nav" id="nav">
       <a href="#recognize">Узнаёте себя?</a>
       <a href="#method">О методе</a>
+      <a href="#diplomas">Дипломы</a>
       <a href="#diagnostic">Диагностика</a>
       <a href="#videos">Видео</a>
       <a href="#faq">Вопросы</a>
+      <a href="#reviews">Отзывы</a>
       <!-- BLOGNAV:START --><a href="blog/">Статьи</a><!-- BLOGNAV:END -->
     </nav>
     <div class="header__actions">
-      <a href="#contact" class="btn btn--primary btn--sm">Записаться на бесплатную диагностику</a>
+      <a href="#contact" class="btn btn--primary btn--sm">Бесплатная диагностика</a>
     </div>
     <button class="burger" id="burger" aria-label="Меню">
       <span></span><span></span><span></span>
@@ -323,17 +313,60 @@
     </div>
   </section>
 
+  <section class="diplomas" id="diplomas">
+    <div class="container">
+      <h2 class="section-title">Образование и квалификация</h2>
+      <p class="diplomas__intro">Дипломы и образовательные документы. Нажмите на документ, чтобы рассмотреть его отдельно.</p>
+      <div class="diplomas__grid">
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-1.jpg" target="_blank" rel="noopener" aria-label="Открыть документ: Диплом бакалавра по направлению «Психология»"><img src="images/diplomas/diploma-1.jpg" alt="Диплом бакалавра по направлению «Психология»" loading="lazy"></a>
+          <figcaption><strong>Диплом бакалавра по направлению «Психология»</strong><span>Московский институт психоанализа, Москва</span></figcaption>
+        </figure>
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-2.png" target="_blank" rel="noopener" aria-label="Открыть документ: Психосоматика детских болезней. Психологическое сопровождение детей с психосоматическими расстройствами"><img src="images/diplomas/diploma-2.png" alt="Психосоматика детских болезней. Психологическое сопровождение детей с психосоматическими расстройствами" loading="lazy"></a>
+          <figcaption><strong>Психосоматика детских болезней. Психологическое сопровождение детей с психосоматическими расстройствами</strong><span>АНО «НИИДПО», удостоверение о повышении квалификации</span></figcaption>
+        </figure>
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-3.png" target="_blank" rel="noopener" aria-label="Открыть документ: Вводный курс по танцевально-двигательной психотерапии «Основные жизненные темы»"><img src="images/diplomas/diploma-3.png" alt="Вводный курс по танцевально-двигательной психотерапии «Основные жизненные темы»" loading="lazy"></a>
+          <figcaption><strong>Вводный курс по танцевально-двигательной психотерапии «Основные жизненные темы»</strong><span>Институт Практической Психологии и Психоанализа</span></figcaption>
+        </figure>
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-4.png" target="_blank" rel="noopener" aria-label="Открыть документ: Базовые навыки когнитивно-поведенческой психотерапии"><img src="images/diplomas/diploma-4.png" alt="Базовые навыки когнитивно-поведенческой психотерапии" loading="lazy"></a>
+          <figcaption><strong>Базовые навыки когнитивно-поведенческой психотерапии</strong><span>Сообщество Психологии и Развития</span></figcaption>
+        </figure>
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-5.jpg" target="_blank" rel="noopener" aria-label="Открыть документ: Системно-семейная арт-терапия"><img src="images/diplomas/diploma-5.jpg" alt="Системно-семейная арт-терапия" loading="lazy"></a>
+          <figcaption><strong>Системно-семейная арт-терапия</strong><span>OSNOVA</span></figcaption>
+        </figure>
+        <figure class="diplomas__item">
+          <a href="images/diplomas/diploma-6.jpg" target="_blank" rel="noopener" aria-label="Открыть документ: Искусство задавать вопросы"><img src="images/diplomas/diploma-6.jpg" alt="Искусство задавать вопросы" loading="lazy"></a>
+          <figcaption><strong>Искусство задавать вопросы</strong><span>The Institute of Philosophical Practices, семинар</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews-link" id="reviews">
+    <div class="container reviews-link__inner">
+      <div>
+        <h2 class="section-title">Отзывы о моей работе</h2>
+        <p>Посмотрите отзывы клиентов на моей странице в Яндекс Картах. Там же можно поделиться своим опытом работы со мной.</p>
+      </div>
+      <a class="btn btn--ghost" href="https://yandex.ru/maps/org/psikholog_tatyana_pronina/65552740732/reviews/" target="_blank" rel="noopener">Отзывы на Яндекс Картах</a>
+    </div>
+  </section>
+
   <!-- ФОРМА -->
   <section class="form-section deco" id="contact">
     <svg class="leaf leaf--tr" aria-hidden="true"><use href="#branch"/></svg>
     <div class="container form-section__inner">
       <div class="form-section__text">
         <p class="section-eyebrow">Запись</p>
-        <h2 class="section-title">Расскажите, что у вас происходит</h2>
-        <p>Можно одной фразой и неидеально. Я прочитаю сама и отвечу лично, без давления. Всё, что вы напишете, останется между нами.</p>
+        <h2 class="section-title">Запишитесь на бесплатную диагностику</h2>
+        <p>Оставьте имя и удобный контакт. Я отвечу лично, чтобы договориться о встрече. Подробности вашей ситуации обсудим при общении.</p>
         <p class="form-section__care">Вы уже сделали важное: заметили, что так больше не хочется. Следующий шаг совсем небольшой.</p>
       </div>
-      <form class="form" id="leadForm">
+      <form class="form ym-hide-content" id="leadForm">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <label>
           <span>Как к вам обращаться</span>
@@ -343,12 +376,11 @@
           <span>Телефон или Telegram</span>
           <input type="text" name="contact" placeholder="+7 ... или @ник" required>
         </label>
-        <label>
-          <span>Что беспокоит (необязательно)</span>
-          <textarea name="comment" rows="3" placeholder="Например: всё держится на мне / ссоры в паре / переживаю за ребёнка"></textarea>
+        <label class="form__consent">
+          <input type="checkbox" name="consent" required value="yes" class="ym-disable-keys">
+          <span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a>.</span>
         </label>
         <button type="submit" class="btn btn--primary btn--block">Записаться на бесплатную диагностику</button>
-        <p class="form__hint">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
       </form>
     </div>
   </section>
@@ -364,6 +396,11 @@
     <div class="footer__links">
       <a href="https://t.me/proninat" target="_blank" rel="noopener">Telegram: @proninat</a>
       <a href="https://t.me/talksimply" target="_blank" rel="noopener">Канал <strong>Дом внутри</strong> в Telegram</a>
+      <a href="#diplomas">Дипломы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку данных</a>
+      <button type="button" class="privacy-settings" id="privacySettings">Настроить аналитику</button>
     </div>
     <div class="footer__copy">
       <span>© <span id="year"></span> Татьяна Пронина</span>
@@ -371,7 +408,12 @@
   </div>
 </footer>
 
+<aside id="analyticsNotice" class="analytics-notice" aria-label="Настройки аналитики" hidden>
+  <p>Сайт может использовать Яндекс Метрику для статистики посещений. Вы можете разрешить или отключить аналитику. <a href="privacy.html#analytics">Подробнее</a>.</p>
+  <div><button type="button" class="btn btn--ghost btn--sm" id="analyticsDecline">Отключить</button><button type="button" class="btn btn--primary btn--sm" id="analyticsAccept">Разрешить</button></div>
+</aside>
 <script src="script.js"></script>
+<script src="analytics.js"></script>
 <script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"pronina-dom-vnutri",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body>
 </html>
